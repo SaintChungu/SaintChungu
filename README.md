@@ -1,26 +1,27 @@
-<h1 align="center">Mr SAINT CHUNGU CHIUNGU</h1>
-<h3 align="center">A passionate frontend developer and backend devolper</h3>
+## Hi there 👋, I'm Saint Chungu Chiungu
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saintchungu&label=Profile%20views&color=0e75b6&style=flat" alt="saintchungu" /> </p>
+A full-stack software engineer who builds reliable web platforms, secure APIs, and operational workflows. Combining hands-on experience in IT support, project delivery, and cybersecurity with modern full-stack development, I focus on keeping complex systems clean, auditable, and practical under real-world pressure.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saintchungu" alt="saintchungu" /></a> </p>
+Full-Stack Software Engineer · IT Operations & Security · Pretoria, South Africa  
+[opsflow-platform-beige.vercel.app](https://opsflow-platform-beige.vercel.app) · [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
 
-- 📫 How to reach me **saintchungujr01@gail.com**
+## 🛠 What I work with
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/saintx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="saintx" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/saint chiungu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saint chiungu" height="30" width="40" /></a>
-<a href="https://fb.com/saint chiungu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="saint chiungu" height="30" width="40" /></a>
-<a href="https://instagram.com/@iam_saint_chiungu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@iam_saint_chiungu" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/iamsaint" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="iamsaint" height="30" width="40" /></a>
-</p>
+**Languages & Frameworks:** TypeScript · JavaScript · Python · Kotlin · C++ · Node.js · Express 5 · NestJS · React · Vite · Tailwind CSS · HTML5 · CSS3
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**Mobile & Web Systems:** Android · RESTful APIs · Role-Based Access Control (RBAC) · Zod Schema Validation · Multi-Portal SaaS Architecture
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saintchungu&show_icons=true&locale=en&layout=compact" alt="saintchungu" /></p>
+**Data & Storage:** PostgreSQL · MySQL · Prisma ORM · Supabase · Relational Schema Design · Audit Logging
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saintchungu&show_icons=true&locale=en" alt="saintchungu" /></p>
+**Security & DevOps:** JWT Authentication · Password Hashing (`bcryptjs`) · HTTP Security Headers (`Helmet`) · OWASP Practices · Penetration Testing Fundamentals · Git & GitHub · Linux · Render · Vercel
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saintchungu&" alt="saintchungu" /></p>
+## 🚀 Projects
+
+⚡ **[OpsFlow](https://github.com)** - Enterprise B2B operations, SLA task routing, and governance platform built with TypeScript, Node.js, Express 5, Prisma ORM, PostgreSQL (Supabase), and React. Features role-tailored portals (`ADMIN`, `MANAGER`, `MEMBER`), a 4-stage Kanban board with overdue SLA detection, and an immutable PostgreSQL audit ledger. ([Live App](https://opsflow-platform-beige.vercel.app))
+
+*(More full-stack, mobile, and security projects actively in progress — check back soon.)*
+
+## 📫 Connect with me
+
+**Email:** [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com) · **Live App:** [opsflow-platform-beige.vercel.app](https://opsflow-platform-beige.vercel.app)  
+**Profiles:** [GitHub](https://github.com) · [LinkedIn](https://linkedin.com) · [DEV](https://dev.to/saintx) · [YouTube](https://www.youtube.com/c/iamsaint) · [Instagram](https://instagram.com) · [Facebook](https://fb.com)
