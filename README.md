@@ -1,31 +1,28 @@
-# Hi there, I'm Saint Chungu Chiungu 👋
+## Hi there 👋, I'm Saint Chungu Chiungu
 
-**Full-Stack Software Engineer • IT Operations & Cybersecurity**  
-📍 Pretoria / Gauteng, South Africa • 🌐 [saint-portfolio-six.vercel.app](https://vercel.app) • ✉️ [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
+Full-Stack Software Engineer based in Pretoria, South Africa, building complete web applications from front-end interfaces to back-end systems and databases. With a background in software development, project delivery, and cybersecurity, I build business portals, security auditing tools, workflow automation systems, and interactive web applications that keep daily operations running smoothly.
 
----
+Full-Stack Software Engineer · IT Operations & Security · [saint-portfolio-six.vercel.app](https://vercel.app)
 
-### 🚀 Featured Production Builds
+## 🛠 What I work with
 
-| Project | Domain | Live Demo | Stack & Key Engineering Highlights |
-| :--- | :--- | :--- | :--- |
-| **[OpsFlow](https://github.com)** | Enterprise B2B Operations & SLA SaaS | [opsflow-platform-beige.vercel.app](https://vercel.app) | **TypeScript • Node.js • Express 5 • Prisma • PostgreSQL • React • Tailwind CSS** — Role-tailored workspaces (`ADMIN`, `MANAGER`, `MEMBER`), 4-stage Kanban board with overdue SLA detection, 1-click recruiter sandbox, and POPIA-aligned audit ledger. |
-| **[SentinelOps](https://github.com)** | Cybersecurity & Compliance Auditor | [sentinelops-brown.vercel.app](https://vercel.app) | **TypeScript • React • Vite • Node.js • Express • TLS/Crypto Inspection** — Dual-lens revenue-risk security scanner, live TLS/SSL & HTTP security header inspector, POPIA & PCI-DSS readiness engine, and stack-specific remediation patch generator. |
-| **[EISA Prep](https://github.com)** | 3D Spatial EdTech Platform | [eisa-prep.vercel.app](https://vercel.app) | **HTML5 • CSS3 (`preserve-3d`) • Vanilla JS • Three.js (WebGL)** — Interactive 3D spatial exam trainer for QCTO / Services SETA SAQA 101869 NQF Level 5 Project Manager certification with 20 study modules, spaced-repetition drills, and Paper 1 & 2 mock exams. |
+**Languages & Frameworks:** TypeScript · JavaScript · Python · Kotlin · C++ · Node.js · Express 5 · NestJS · React · Vite · Tailwind CSS · Three.js (WebGL)
 
----
+**APIs & Architecture:** RESTful APIs · Role-Based Access Control (RBAC) · Zod Validation · Multi-Portal SaaS Architecture · Spatial 3D UI
 
-### 🛠️ Core Engineering Stack
+**Data & Storage:** PostgreSQL · MySQL · Prisma ORM · Supabase · Relational Schema Design · Immutable Audit Logging
 
-- **Languages & Frameworks:** TypeScript, JavaScript, Python, Kotlin, C++, Node.js, Express 5, NestJS, React, Vite, Tailwind CSS, Three.js (WebGL)
-- **APIs & Architecture:** RESTful APIs, Role-Based Access Control (RBAC), Zod Validation, Multi-Portal SaaS Architecture, Spatial 3D UI
-- **Data & Storage:** PostgreSQL, MySQL, Prisma ORM, Supabase, Relational Schema Design, Immutable Audit Logging
-- **Security & DevOps:** JWT Auth, `bcryptjs`, Helmet, TLS/SSL & HTTP Header Auditing, POPIA & PCI-DSS Readiness, OWASP Practices, Linux, Git, Render & Vercel
+**Security & Operations:** JWT Auth · bcryptjs · Helmet · TLS/SSL & HTTP Header Auditing · POPIA & PCI-DSS Readiness · OWASP Practices · Linux · Git · Render & Vercel
 
----
+## 🚀 Projects
 
-### 📫 Connect With Me
+⚙️ **[OpsFlow](https://github.com)** - Enterprise B2B operations, SLA task routing, and governance platform featuring role-tailored portals (`ADMIN`, `MANAGER`, `MEMBER`), a 4-stage Kanban board with automatic overdue SLA detection, 1-click recruiter sandbox mode, and a POPIA-aligned PostgreSQL audit ledger. · [Live App](https://vercel.app)
 
-- **Portfolio:** [saint-portfolio-six.vercel.app](https://vercel.app)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **Email:** [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
+🛡️ **[SentinelOps](https://github.com)** - Dual-lens revenue-risk security auditor, live TLS/SSL certificate and HTTP security header inspector, POPIA & PCI-DSS readiness engine, and stack-specific remediation patch generator with executive reporting. · [Live App](https://vercel.app)
+
+🧊 **[EISA Prep](https://github.com)** - Interactive 3D spatial exam preparation platform for QCTO / Services SETA SAQA 101869 NQF Level 5 Project Manager certification, engineered with a Three.js WebGL telemetry core, CSS3 3D perspective physics, 20 study modules, spaced-repetition drills, and Paper 1 & 2 mock exams. · [Live App](https://vercel.app)
+
+## 📫 Connect
+
+✉️ [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com) · 🌐 [saint-portfolio-six.vercel.app](https://vercel.app) · 💼 [LinkedIn](https://linkedin.com)
+
