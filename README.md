@@ -1,27 +1,31 @@
-## Hi there 👋, I'm Saint Chungu Chiungu
+# Hi there, I'm Saint Chungu Chiungu 👋
 
-A full-stack software engineer who builds reliable web platforms, secure APIs, and operational workflows. Combining hands-on experience in IT support, project delivery, and cybersecurity with modern full-stack development, I focus on keeping complex systems clean, auditable, and practical under real-world pressure.
+**Full-Stack Software Engineer • IT Operations & Cybersecurity**  
+📍 Pretoria / Gauteng, South Africa • 🌐 [saint-portfolio-six.vercel.app](https://vercel.app) • ✉️ [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
 
-Full-Stack Software Engineer · IT Operations & Security · Pretoria, South Africa  
-[opsflow-platform-beige.vercel.app](https://opsflow-platform-beige.vercel.app) · [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
+---
 
-## 🛠 What I work with
+### 🚀 Featured Production Builds
 
-**Languages & Frameworks:** TypeScript · JavaScript · Python · Kotlin · C++ · Node.js · Express 5 · NestJS · React · Vite · Tailwind CSS · HTML5 · CSS3
+| Project | Domain | Live Demo | Stack & Key Engineering Highlights |
+| :--- | :--- | :--- | :--- |
+| **[OpsFlow](https://github.com)** | Enterprise B2B Operations & SLA SaaS | [opsflow-platform-beige.vercel.app](https://vercel.app) | **TypeScript • Node.js • Express 5 • Prisma • PostgreSQL • React • Tailwind CSS** — Role-tailored workspaces (`ADMIN`, `MANAGER`, `MEMBER`), 4-stage Kanban board with overdue SLA detection, 1-click recruiter sandbox, and POPIA-aligned audit ledger. |
+| **[SentinelOps](https://github.com)** | Cybersecurity & Compliance Auditor | [sentinelops-brown.vercel.app](https://vercel.app) | **TypeScript • React • Vite • Node.js • Express • TLS/Crypto Inspection** — Dual-lens revenue-risk security scanner, live TLS/SSL & HTTP security header inspector, POPIA & PCI-DSS readiness engine, and stack-specific remediation patch generator. |
+| **[EISA Prep](https://github.com)** | 3D Spatial EdTech Platform | [eisa-prep.vercel.app](https://vercel.app) | **HTML5 • CSS3 (`preserve-3d`) • Vanilla JS • Three.js (WebGL)** — Interactive 3D spatial exam trainer for QCTO / Services SETA SAQA 101869 NQF Level 5 Project Manager certification with 20 study modules, spaced-repetition drills, and Paper 1 & 2 mock exams. |
 
-**Mobile & Web Systems:** Android · RESTful APIs · Role-Based Access Control (RBAC) · Zod Schema Validation · Multi-Portal SaaS Architecture
+---
 
-**Data & Storage:** PostgreSQL · MySQL · Prisma ORM · Supabase · Relational Schema Design · Audit Logging
+### 🛠️ Core Engineering Stack
 
-**Security & DevOps:** JWT Authentication · Password Hashing (`bcryptjs`) · HTTP Security Headers (`Helmet`) · OWASP Practices · Penetration Testing Fundamentals · Git & GitHub · Linux · Render · Vercel
+- **Languages & Frameworks:** TypeScript, JavaScript, Python, Kotlin, C++, Node.js, Express 5, NestJS, React, Vite, Tailwind CSS, Three.js (WebGL)
+- **APIs & Architecture:** RESTful APIs, Role-Based Access Control (RBAC), Zod Validation, Multi-Portal SaaS Architecture, Spatial 3D UI
+- **Data & Storage:** PostgreSQL, MySQL, Prisma ORM, Supabase, Relational Schema Design, Immutable Audit Logging
+- **Security & DevOps:** JWT Auth, `bcryptjs`, Helmet, TLS/SSL & HTTP Header Auditing, POPIA & PCI-DSS Readiness, OWASP Practices, Linux, Git, Render & Vercel
 
-## 🚀 Projects
+---
 
-⚡ **[OpsFlow](https://github.com)** - Enterprise B2B operations, SLA task routing, and governance platform built with TypeScript, Node.js, Express 5, Prisma ORM, PostgreSQL (Supabase), and React. Features role-tailored portals (`ADMIN`, `MANAGER`, `MEMBER`), a 4-stage Kanban board with overdue SLA detection, and an immutable PostgreSQL audit ledger. ([Live App](https://opsflow-platform-beige.vercel.app))
+### 📫 Connect With Me
 
-*(More full-stack, mobile, and security projects actively in progress — check back soon.)*
-
-## 📫 Connect with me
-
-**Email:** [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com) · **Live App:** [opsflow-platform-beige.vercel.app](https://opsflow-platform-beige.vercel.app)  
-**Profiles:** [GitHub](https://github.com) · [LinkedIn](https://linkedin.com) · [DEV](https://dev.to/saintx) · [YouTube](https://www.youtube.com/c/iamsaint) · [Instagram](https://instagram.com) · [Facebook](https://fb.com)
+- **Portfolio:** [saint-portfolio-six.vercel.app](https://vercel.app)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Email:** [saintchungujr01@gmail.com](mailto:saintchungujr01@gmail.com)
